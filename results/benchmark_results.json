@@ -2,8 +2,8 @@
   {
     "strategy": "cache_aside",
     "profile": "read-heavy",
-    "throughput_rps": 778.34,
-    "avg_latency_ms": 0.298,
+    "throughput_rps": 942.66,
+    "avg_latency_ms": 0.196,
     "db_reads": 228,
     "db_writes": 395,
     "cache_hit_rate": 0.8579,
@@ -12,13 +12,13 @@
     "pre_flush_db_writes": null,
     "pre_flush_pending_writes": null,
     "total_requests": 2000,
-    "duration_sec": 2.57
+    "duration_sec": 2.12
   },
   {
     "strategy": "cache_aside",
     "profile": "balanced",
-    "throughput_rps": 708.7,
-    "avg_latency_ms": 0.437,
+    "throughput_rps": 796.55,
+    "avg_latency_ms": 0.358,
     "db_reads": 379,
     "db_writes": 1007,
     "cache_hit_rate": 0.6183,
@@ -27,13 +27,13 @@
     "pre_flush_db_writes": null,
     "pre_flush_pending_writes": null,
     "total_requests": 2000,
-    "duration_sec": 2.82
+    "duration_sec": 2.51
   },
   {
     "strategy": "cache_aside",
     "profile": "write-heavy",
-    "throughput_rps": 613.77,
-    "avg_latency_ms": 0.622,
+    "throughput_rps": 726.35,
+    "avg_latency_ms": 0.47,
     "db_reads": 222,
     "db_writes": 1625,
     "cache_hit_rate": 0.408,
@@ -42,13 +42,13 @@
     "pre_flush_db_writes": null,
     "pre_flush_pending_writes": null,
     "total_requests": 2000,
-    "duration_sec": 3.26
+    "duration_sec": 2.75
   },
   {
     "strategy": "write_through",
     "profile": "read-heavy",
-    "throughput_rps": 964.03,
-    "avg_latency_ms": 0.182,
+    "throughput_rps": 1016.48,
+    "avg_latency_ms": 0.164,
     "db_reads": 0,
     "db_writes": 395,
     "cache_hit_rate": 1.0,
@@ -57,13 +57,13 @@
     "pre_flush_db_writes": null,
     "pre_flush_pending_writes": null,
     "total_requests": 2000,
-    "duration_sec": 2.07
+    "duration_sec": 1.97
   },
   {
     "strategy": "write_through",
     "profile": "balanced",
-    "throughput_rps": 789.14,
-    "avg_latency_ms": 0.366,
+    "throughput_rps": 857.26,
+    "avg_latency_ms": 0.306,
     "db_reads": 0,
     "db_writes": 1007,
     "cache_hit_rate": 1.0,
@@ -72,13 +72,13 @@
     "pre_flush_db_writes": null,
     "pre_flush_pending_writes": null,
     "total_requests": 2000,
-    "duration_sec": 2.53
+    "duration_sec": 2.33
   },
   {
     "strategy": "write_through",
     "profile": "write-heavy",
-    "throughput_rps": 699.97,
-    "avg_latency_ms": 0.496,
+    "throughput_rps": 727.99,
+    "avg_latency_ms": 0.464,
     "db_reads": 0,
     "db_writes": 1625,
     "cache_hit_rate": 1.0,
@@ -87,13 +87,13 @@
     "pre_flush_db_writes": null,
     "pre_flush_pending_writes": null,
     "total_requests": 2000,
-    "duration_sec": 2.86
+    "duration_sec": 2.75
   },
   {
     "strategy": "write_back",
     "profile": "read-heavy",
-    "throughput_rps": 1095.39,
-    "avg_latency_ms": 0.067,
+    "throughput_rps": 1095.17,
+    "avg_latency_ms": 0.072,
     "db_reads": 0,
     "db_writes": 50,
     "cache_hit_rate": 1.0,
@@ -107,8 +107,8 @@
   {
     "strategy": "write_back",
     "profile": "balanced",
-    "throughput_rps": 1025.19,
-    "avg_latency_ms": 0.101,
+    "throughput_rps": 1058.38,
+    "avg_latency_ms": 0.098,
     "db_reads": 0,
     "db_writes": 50,
     "cache_hit_rate": 1.0,
@@ -117,13 +117,13 @@
     "pre_flush_db_writes": 0,
     "pre_flush_pending_writes": 436,
     "total_requests": 2000,
-    "duration_sec": 1.95
+    "duration_sec": 1.89
   },
   {
     "strategy": "write_back",
     "profile": "write-heavy",
-    "throughput_rps": 958.4,
-    "avg_latency_ms": 0.138,
+    "throughput_rps": 993.53,
+    "avg_latency_ms": 0.135,
     "db_reads": 0,
     "db_writes": 50,
     "cache_hit_rate": 1.0,
@@ -132,6 +132,6 @@
     "pre_flush_db_writes": 0,
     "pre_flush_pending_writes": 483,
     "total_requests": 2000,
-    "duration_sec": 2.09
+    "duration_sec": 2.01
   }
 ]

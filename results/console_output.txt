@@ -1,0 +1,45 @@
+
+=== cache_aside / read-heavy (80% read / 20% write) ===
+done: 2000 reqs in 2.12s, 942.66 req/s, hit=85.79%, db_reads=228, db_writes=395
+
+=== cache_aside / balanced (50% read / 50% write) ===
+done: 2000 reqs in 2.51s, 796.55 req/s, hit=61.83%, db_reads=379, db_writes=1007
+
+=== cache_aside / write-heavy (20% read / 80% write) ===
+done: 2000 reqs in 2.75s, 726.35 req/s, hit=40.80%, db_reads=222, db_writes=1625
+
+=== write_through / read-heavy (80% read / 20% write) ===
+done: 2000 reqs in 1.97s, 1016.48 req/s, hit=100.00%, db_reads=0, db_writes=395
+
+=== write_through / balanced (50% read / 50% write) ===
+done: 2000 reqs in 2.33s, 857.26 req/s, hit=100.00%, db_reads=0, db_writes=1007
+
+=== write_through / write-heavy (20% read / 80% write) ===
+done: 2000 reqs in 2.75s, 727.99 req/s, hit=100.00%, db_reads=0, db_writes=1625
+
+=== write_back / read-heavy (80% read / 20% write) ===
+  write_back pre-flush: strategy=write_back, db_writes=0, pending=273, flush_worker=False
+done: 2000 reqs in 1.83s, 1095.17 req/s, hit=100.00%, db_reads=0, db_writes=50
+
+=== write_back / balanced (50% read / 50% write) ===
+  write_back pre-flush: strategy=write_back, db_writes=0, pending=436, flush_worker=False
+done: 2000 reqs in 1.89s, 1058.38 req/s, hit=100.00%, db_reads=0, db_writes=50
+
+=== write_back / write-heavy (20% read / 80% write) ===
+  write_back pre-flush: strategy=write_back, db_writes=0, pending=483, flush_worker=False
+done: 2000 reqs in 2.01s, 993.53 req/s, hit=100.00%, db_reads=0, db_writes=50
+
+=== SUMMARY ===
+Strategy       Profile           RPS   Avg ms   DB r   DB w    Hit%  Pending  Flushed
+-------------------------------------------------------------------------------------
+cache_aside    read-heavy     942.66    0.196    228    395  85.79%        0        0
+cache_aside    balanced       796.55    0.358    379   1007  61.83%        0        0
+cache_aside    write-heavy    726.35    0.470    222   1625  40.80%        0        0
+write_through  read-heavy    1016.48    0.164      0    395 100.00%        0        0
+write_through  balanced       857.26    0.306      0   1007 100.00%        0        0
+write_through  write-heavy    727.99    0.464      0   1625 100.00%        0        0
+write_back     read-heavy    1095.17    0.072      0     50 100.00%      223       50
+write_back     balanced      1058.38    0.098      0     50 100.00%      386       50
+write_back     write-heavy    993.53    0.135      0     50 100.00%      433       50
+
+Saved: /Users/lizakobzeva/Desktop/Study/cache/results/benchmark_results.json
